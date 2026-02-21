@@ -1,0 +1,96 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:url("image/bg1.jpg");
+}
+
+/* CONTAINER */
+.container{
+  width:360px;
+  background:#8a3a05e5;;
+  padding:30px 28px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+/* TITLE */
+.container h2{
+  margin-bottom:18px;
+  color:#ffffffe0;
+  font-weight:600;
+}
+
+/* ERROR MESSAGE */
+.error{
+  min-height:18px;
+  font-size:14px;
+  margin-bottom:12px;
+  color:red;
+}
+
+/* INPUTS */
+form input{
+  width:100%;
+  padding:11px 12px;
+  margin-bottom:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:14px;
+  transition:0.2s;
+}
+
+form input:focus{
+  border-color:#007bff;
+  outline:none;
+  box-shadow:0 0 0 2px rgba(0,123,255,0.1);
+}
+
+/* BUTTON */
+form button{
+  width:100%;
+  padding:11px;
+  border:none;
+  border-radius:6px;
+  background:#007bff;
+  color:#fff;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+form button:hover{
+  background:#0056d2;
+}
+
+/* LOGIN LINK */
+.login-link{
+  margin-top:14px;
+  font-size:14px;
+  color:#f7f4f4;
+}
+
+.login-link a{
+  color:#007bff;;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.login-link a:hover{
+  text-decoration:underline;
+}
+
+/* SUCCESS STATE */
+.error[style*="green"]{
+  color:green;
+}
